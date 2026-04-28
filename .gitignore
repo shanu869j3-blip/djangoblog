@@ -1,8 +1,7 @@
+env/
+venv/
+bl_env/
 __pycache__/
 *.pyc
 db.sqlite3
 .env
-venv/
-bl_env/
-*.log
-.DS_Store
